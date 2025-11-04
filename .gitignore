@@ -1,0 +1,9 @@
+.venv/
+.idea/
+__pycache__/
+.ruff_cache
+.pytest_cache
+.env
+task.txt
+test_data_employees_db.JSON
+tests/
