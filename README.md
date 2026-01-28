@@ -1,10 +1,13 @@
 # CLI DB Employees
 
-A command-line application for managing employee database operations with PostgreSQL. This application implements a complete employee management system with data generation, bulk insertion, querying, and performance optimization capabilities.
+A command-line application for managing employee database operations with PostgreSQL. 
+This application implements a complete employee management system with data generation, bulk insertion, querying, 
+and performance optimization capabilities.
 
 ## Overview
 
-This application provides a CLI interface for employee database operations, implementing all requirements from the assignment. It supports creating employee records, generating large test datasets, querying with filters, and database optimization.
+This application provides a CLI interface for employee database operations, implementing all requirements from the assignment. 
+It supports creating employee records, generating large test datasets, querying with filters, and database optimization.
 
 ### Key Features
 
@@ -71,14 +74,14 @@ This application provides a CLI interface for employee database operations, impl
 
 The `.env` file contains the following variables:
 
-- `DB_HOST`: Database host (default: "postgres")
-- `DB_PORT`: Database port (default: "5432")
-- `DB_NAME`: Database name (default: "AAApp")
-- `DB_USER`: Database user (default: "admin")
+- `DB_HOST`: Database host 
+- `DB_PORT`: Database port 
+- `DB_NAME`: Database name 
+- `DB_USER`: Database user 
 - `DB_PASSWORD`: Database password
-- `DB_LOCAL_CONNECTION`: Local connection string (default: "localhost:5433")
+- `DB_LOCAL_CONNECTION`: Local connection string
 - `SECRET_KEY`: Secret key for authentication
-- `ALGORITHM`: Algorithm for authentication (default: "HS256")
+- `ALGORITHM`: Algorithm for authentication
 
 **Note**: You can simply rename `.example_env` to `.env` to get started with default configuration.
 
@@ -303,7 +306,7 @@ python main.py <command>
 
 Detailed implementation documentation and performance metrics are available in `results/results.md`.
 
-## License
+## 👨‍💻 Author
 
-[Add license information if applicable]
+**srt-2000** - [srt2000888@gmail.ru](mailto:srt2000888@gmail.ru)
 
